@@ -1,1 +1,44 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+:root{
+    /* --color-bg:white; */
+    --color-bg:#74a0c9;
+    --color-text:black;
+    /* --chart-backgroundColor:#CDD0D5; */
+    --chart-backgroundColor:white;
+
+    --chart-weathers:black;
+    --chart-weather:black;
+    --chart-weatherse:yellow;
+    --chart-bar:white;
+    --chart-icon:black;
+    /* --background-image:url("src/app/images/machine.jpg"); */
+    --title-backgroundColor:#C4E5FF;
+}
+[data-theme="dark"]{
+    /* --color-bg:#1E2945; */
+    --color-bg:black;
+    --color-text:white;
+    --color-weatherdata1:#171F21;
+   --chart-backgroundColor:#1E2945;
+   --chart-weather:white;
+   --chart-weathers:white;
+   --chart-weatherse: #66D6FF;
+   --chart-bar:#1E2945;
+   --chart-icon:white;
+   /* --background-image:url("src/app/images/machine.jpg"); */
+   --title-backgroundColor:#7cc8ee;
+
+}
+@media only screen and (max-width: 792px) {
+    .example-container {
+      width: 100%;
+    }
+}
+@media only screen and (min-width: 792px) {
+    .example-container {
+      width: 100%;
+    }
+}

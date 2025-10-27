@@ -1,0 +1,19 @@
+.container-fluid{
+    height: 100%;
+    width: 100%;
+    /* background-color: #FEFEFE !important; */
+    /* background-color: rgb(214, 12, 12)!important; */
+    /* background-color:#E1D5CB !important; */
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+
+    
+}
+.header{
+    margin: auto;
+    width:75%;
+}
+.raj{
+    color:black;
+    /* margin-left: 125px;
+    margin-top:-45px; */
+}

@@ -1,0 +1,181 @@
+.header1{
+  /* height:2%; */
+  background-color:#FFFFFF;
+  padding: 5px;
+}
+.header{
+  height: 10px;
+  background-color:#044B90;
+}
+.header1 {
+
+  /* background: linear-gradient(-45deg,#23d5ab, #93c559, #78BB7B); */
+  /* background: linear-gradient(-45deg,#53e71d, #c559a8, #bb7886); */
+  background-color:#ffffffde;
+
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+.footer{
+  height: 10px;
+  background-color:#1E2022;
+}
+.flow{
+  height: 80%;
+  width:80%;
+  /* padding: 5px; */
+  /* margin-top: 2.5%; */
+}
+.flow1{
+  height: 100%;
+  width:60%;
+  /* margin-top: -10%; */
+  /* margin-top: 2%; */
+}
+.flow2{
+  height: 85%;
+  width:60%;
+  /* margin-top: -10%; */
+  /* margin-top: 2%; */
+}
+.button {
+  background-color: #1E2022; 
+  border: none;
+  color: white;
+  /* color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px; */
+}
+
+.flow3{
+  /* height: auto; */
+  height:150%;
+  width:150%;
+
+}
+
+
+.active{
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  /* background: linear-gradient(-45deg, #ee7752, #EAE3BF, #78BB7B, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradient1 15s ease infinite;
+  text-align: center;
+
+  border-radius: 5px; */
+
+}
+/* @keyframes gradient1 {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+} */
+.dropbtn {
+  /* background-color: #1E2022; */
+  /* background: linear-gradient(-45deg,#23d5ab, #93c559, #78BB7B); */
+  /* background-color: #23d5ab; */
+  background-color: #C5C4C2;
+  /* color: white; */
+  /* background: linear-gradient(-45deg,#23d5ab, #93c559, #78BB7B); */
+  padding: 5px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+.dropbtn1 {
+  /* background-color: #1E2022; */
+  /* background: linear-gradient(-45deg,#23d5ab, #93c559, #78BB7B); */
+  /* background-color: #23d5ab; */
+  background-color: #C5C4C2;
+  /* color: white; */
+  /* background: linear-gradient(-45deg,#23d5ab, #93c559, #78BB7B); */
+  padding: 5px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  width:130px;
+  margin-left: 40px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(255, 0, 0, 0.2);
+  z-index: 2;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {background-color: #f0f96fae}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #bcd9f5;
+}
+
+
+.dropdown1 {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown1-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 230px;
+  box-shadow: 0px 8px 16px 0px rgba(255, 0, 0, 0.2);
+  z-index: 2;
+}
+
+.dropdown1-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown1-content a:hover {background-color: #f0f96fae}
+
+.dropdown1:hover .dropdown1-content {
+  display: block;
+}
+
+.dropdown1:hover .dropbtn1 {
+  background-color: #bcd9f5;
+}
+.navbar{
+  background-color: #EEEDED;
+  /* background: linear-gradient(-45deg,#23d5ab, #93c559, #78BB7B); */
+}

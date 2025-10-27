@@ -1,0 +1,107 @@
+
+
+<div class="container-fluid" style="background-color:#FFFFFF;" >
+  <div class="row rowstyle" style="margin-bottom: 2%;">
+          <div class="col-12 col-xs-12 col-sm-12 col-md-3 col-lg-3 col-xl-3 col-xxl-3 "  >
+      <div class="header1 d-flex justify-content-start align-items-center" style="background-color:#FFFFFF;">
+        <div class="table-responsive"  >
+
+            <table class="table custom-table" >
+        <thead>
+          <tr>
+            <th scope="col">Flow Tx</th>
+
+          </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="col">Actual Flow</th>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{{Flow}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l/s</td>
+              </tr>
+              <tr>
+                <th scope="col">Cumulative Flow</th>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;{{Perday}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;m<sup>3</sup></td>
+              </tr>
+              <tr>
+                <th scope="col">Today Flow</th>
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;{{Cumulative}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;m<sup>3</sup></td>
+              </tr>
+
+
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="header1 d-flex justify-content-start align-items-center" style="background-color:#FFFFFF;">
+        <div class="table-responsive">
+          <table class="table  custom-table" >
+        <thead>
+              <tr>
+                <th scope="col">Pressure Tx</th>
+
+              </tr>
+
+            </thead>
+<tbody>
+<tr>
+<th scope="col">Pressure</th>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{{Pressure}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bar</td>
+</tr>
+
+</tbody>
+          </table>
+        </div>
+      </div>
+      <div class="header1 d-flex justify-content-start align-items-center" style="background-color:#FFFFFF;">
+        <div class="table-responsive">
+          <table class="table  custom-table" >
+        <thead>
+          <tr>
+            <th scope="col">Water Quality</th>
+
+          </tr>
+            </thead>
+<tbody>
+<tr>
+<th scope="col">pH</th>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{{pH}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<th scope="col">Conductivity</th>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{{Conductivity}}&nbsp;&nbsp;&nbsp;µs/cm</td>
+</tr>
+<tr>
+<th scope="col">Chlorine</th>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{{Chlorine}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ppm</td>
+</tr>
+
+</tbody>
+          </table>
+        </div>
+      </div>
+          </div>
+          <div class="col-12 col-xs-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 header4" >
+            <div class=" d-flex justify-content-center align-items-center" >
+              <!-- <highcharts-chart 
+              [Highcharts]="Highcharts"
+              [options]="options12"
+              [(update)]="updateFlag">
+              </highcharts-chart> -->
+              <!-- <div class="chart-container"> -->
+                  <highcharts-chart 
+                    [Highcharts]="Highcharts" 
+                    [options]="voltagechart"
+                    [(update)]="updateFlag">
+                  </highcharts-chart>
+                <!-- </div> -->
+            </div>
+          </div>
+          <div class="col-12 col-xs-12 col-sm-12 col-md-3 col-lg-3 col-xl-3 col-xxl-3 header3" style="background-color: #FDFDFD;" >
+            <div class=" d-flex justify-content-center align-items-center" >
+              <img class="img-fluid  flow1 " src="https://tirupurguide.co.in/Map_Images/Tirupur%20Taluk.jpg" alt="Logo Image">
+
+            </div>
+            
+          </div>
+  </div>
+</div>

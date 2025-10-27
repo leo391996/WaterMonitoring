@@ -1,0 +1,107 @@
+<div>
+    <h2>Fetch Timestream Data</h2>
+  
+    <form (submit)="fetchData1()">
+      <label for="startDate">Start Date:</label>
+      <input type="date" id="startDate" [(ngModel)]="startDate" name="startDate" required />
+  
+      <label for="startTime">Start Time:</label>
+      <input type="time" id="startTime" [(ngModel)]="startTime" name="startTime" required />
+  
+      <label for="endDate">End Date:</label>
+      <input type="date" id="endDate" [(ngModel)]="endDate" name="endDate" required />
+  
+      <label for="endTime">End Time:</label>
+      <input type="time" id="endTime" [(ngModel)]="endTime" name="endTime" required />
+  
+      <button type="submit">Fetch Data</button>
+    </form>
+  
+    <div *ngIf="filteredData.length > 0">
+      <h3>Filtered Data</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Value 1</th>
+            <th>Value 2</th>
+            <!-- Add other columns -->
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let data of filteredData1">
+            <td>{{ data.time }}</td>
+            <td>{{ data.value1 }}</td>
+            <td>{{ data.value2 }}</td>
+            <!-- Add other columns -->
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div *ngIf="data.length">
+    <table>
+      <thead>
+        <tr>
+          <th>measure_name</th>
+          <th>time</th>
+          <th>measure_value::varchar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let row of data">
+          <td>{{ row[1] }}</td>
+          <td>{{ row[2] }}</td>
+          <td>{{ row[4] }}</td>
+        </tr>
+      </tbody>
+    </table>
+  
+    
+        <button (click)="exportToCSV()">Export to CSV</button>
+  
+        <!-- Dynamic Table for Arrays -->
+        <table>
+          <thead>
+            <tr>
+              <th *ngFor="let label of columnLabels">{{ label }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let time of thirdArray; let i = index">
+              <td>{{ time }}</td>
+              <td *ngFor="let array of arrays">{{ array[i] ?? 'N/A' }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    
+  <!-- Filtered Data Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Time</th>
+        <th *ngFor="let col of [
+          'CURRENT R', 'CURRENT Y', 'CURRENT B', 'PHASE VOLTAGE RY', 'PHASE VOLTAGE YB', 'PHASE VOLTAGE BR',
+          'ACTIVE POWER R', 'ACTIVE POWER Y', 'ACTIVE POWER B', 'ACTIVE POWER TOTAL', 
+          'POWER FACTOR R', 'POWER FACTOR Y', 'POWER FACTOR B', 'POWER FACTOR TOTAL', 'FREQUENCY'
+        ]">{{ col }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let row of filteredData">
+        <td>{{ row[0] }}</td> <!-- Time Column -->
+        <td *ngFor="let cell of row.slice(1); let i = index"
+        [ngStyle]="{
+              'color': (i === 3 || i === 4 || i === 5) && cell > 417 ? 'red' : 'inherit'
+            }">
+      {{ cell }}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  
+      <!-- <div *ngIf="chart"> -->
+   
+          

@@ -1,0 +1,89 @@
+/* Basic reset for table elements */
+table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Collapse borders */
+    margin: 20px 0; /* Space above and below the table */
+}
+
+/* Header styles */
+thead {
+    background-color: #007bff; /* Primary color */
+    color: white; /* Text color for headers */
+}
+
+th {
+    padding: 10px; /* Space around header text */
+    text-align: left; /* Align header text to the left */
+    border-bottom: 2px solid #0056b3; /* Bottom border for header */
+}
+
+/* Body styles */
+tbody tr {
+    background-color: #f9f9f9; /* Light background for rows */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Slightly darker background for even rows */
+}
+
+tbody tr:hover {
+    background-color: #e0e0e0; /* Highlight on hover */
+}
+
+/* Cell styles */
+td {
+    padding: 10px; /* Space around cell text */
+    border-bottom: 1px solid #ddd; /* Bottom border for cells */
+}
+
+/* Responsive table */
+@media (max-width: 600px) {
+    table {
+        font-size: 14px; /* Smaller font size for smaller screens */
+    }
+    th, td {
+        padding: 8px; /* Reduced padding for smaller screens */
+    }
+}
+
+.timestream-container {
+    width: 100%;
+    max-width: 800px; /* You can adjust this */
+    margin: 0 auto; /* Center the container */
+    padding: 20px;
+    background-color: #f9f9f9; /* Light background for contrast */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  canvas {
+    width: 100% !important; /* Make sure the canvas fills the container */
+    height: 400px; /* Set a height for the chart */
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  th, td {
+    border: 1px solid #080808;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #2cafe7;
+  }
+  
+  tr:hover {
+    background-color: #f1f1f1;
+  }
+  .high-voltage {
+    background-color: rgba(255, 0, 0, 0.3); /* Light red background for indication */
+    color: #b30000; /* Dark red text for better contrast */
+  }
+  .highlight {
+    background-color: #982222;
+  }

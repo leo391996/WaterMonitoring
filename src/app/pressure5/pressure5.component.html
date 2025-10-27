@@ -1,0 +1,98 @@
+<div class="container-fluid" style="background-color:#FFFFFF;" >
+  <div class="row rowstyle" style="margin-bottom: 2%;">
+    <div class="col-12 col-xs-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 col-xxl-4 "  >
+    <P>Last Updated on : &nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.date}}&nbsp;&nbsp;&nbsp;</P>
+  </div>
+  <div class="col-12 col-xs-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 col-xxl-4 "  >
+    <P style="font-size: larger;">𝐙𝐎𝐍𝐄 𝟯𝟎 -𝐃𝐌𝐀𝟓</P>
+  </div>
+  <div class="col-12 col-xs-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 col-xxl-4 "  >
+  </div>
+  </div>
+  <div class="row rowstyle" style="margin-bottom: 2%;">
+          <div class="col-12 col-xs-12 col-sm-12 col-md-3 col-lg-3 col-xl-3 col-xxl-3 "  >
+      <div class="header1 d-flex justify-content-start align-items-center" style="background-color:#FFFFFF;">
+        <div class="table-responsive"  >
+            <table class="table custom-table" >
+        <thead>
+          <tr>
+            <th scope="col">Flow</th>
+          </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="col">Actual Flow</th>
+                <td>&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.flow}}&nbsp;&nbsp;&nbsp;m<sup>3</sup>/s</td>
+              </tr>
+              <tr>
+                <th scope="col">Today Flow</th>
+                <td>&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.perDay}}&nbsp;&nbsp;&nbsp;m<sup>3</sup></td>
+              </tr>
+              <tr>
+                <th scope="col">Cumulative Flow</th>
+                <td>&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.cumulative}}&nbsp;&nbsp;&nbsp;m<sup>3</sup></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="header5 d-flex justify-content-start align-items-center" style="background-color:#FFFFFF;">
+        <div class="table-responsive">
+          <table class="table  custom-table" >
+        <thead>
+              <tr>
+                <th scope="col">Pressure</th>
+              </tr>
+            </thead>
+<tbody>
+<tr>
+<th scope="col">Pressure</th>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.pressure}}&nbsp;&nbsp;&nbsp;bar</td>
+</tr>
+</tbody>
+          </table>
+        </div>
+      </div>
+      <div class="header5 d-flex justify-content-start align-items-center" style="background-color:#FFFFFF;">
+        <div class="table-responsive">
+          <table class="table  custom-table" >
+        <thead>
+          <tr>
+            <th scope="col">Water Quality</th>
+
+          </tr>
+            </thead>
+<tbody>
+<tr>
+<th scope="col">pH</th>
+<td>&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.ph}}&nbsp;&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<th scope="col">Conductivity</th>
+<td>&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.conductivity}}&nbsp;&nbsp;&nbsp;µs</td>
+</tr>
+<tr>
+<th scope="col">Chlorine</th>
+<td>&nbsp;&nbsp;&nbsp;{{zone30dmaentrypoint5data?.chlorine}}&nbsp;&nbsp;&nbsp;ppm</td>
+</tr>
+</tbody>
+          </table>
+        </div>
+      </div>
+          </div>
+          <div class="col-12 col-xs-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 header4" >
+            <div class=" d-flex justify-content-center align-items-center" >
+              <highcharts-chart 
+              [Highcharts]="Highcharts"
+              [options]="options12"
+              [(update)]="updateFlag">
+              </highcharts-chart>
+            </div>
+          </div>
+          <div class="col-12 col-xs-12 col-sm-12 col-md-3 col-lg-3 col-xl-3 col-xxl-3 header3" style="background-color: #FDFDFD;" >
+            <div class=" d-flex justify-content-center align-items-center" >
+              <img class="img-fluid  flow1 " src="https://ecoprotectiontiruppur.s3.ap-south-1.amazonaws.com/tirupurtaluk.jpg" alt="Logo Image">
+            </div>
+          </div>
+  </div>
+</div>

@@ -1,0 +1,145 @@
+
+#map {
+  /* height: 500px; */
+  height: 100vh;
+  width: 100%;
+}
+.location-name {
+  position: absolute;
+  bottom: 20px; /* Adjust this value to change the distance from the bottom */
+  left: 50%; /* Center the text horizontally */
+  transform: translateX(-50%);
+  background-color: white;
+  padding: 10px 10px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+  margin-top: 10px;
+  /* font-weight:bold */
+}
+
+.chart-container {
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto; /* Add horizontal scrollbar */
+  flex-wrap: nowrap; /* Prevent wrapping on small screens */
+  max-width: 100%; /* Limit the container's width to its parent's width */
+}
+
+.chart {
+  flex: 0 0 auto; /* Prevent flex items from shrinking */
+  width: auto; /* Allow the chart to adjust its width based on content */
+  height: 300px; /* Adjust height as needed */
+}
+
+
+
+.video-container {
+  position: relative;
+  width:100%;
+}
+.flow{
+  height: 50%;
+  width:30%;
+  margin-top: -10%;
+}
+
+.flowtext {
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+  text-align: center;
+  /* padding: 6%; */
+  padding-right: -1%;
+  padding-top: 5%;
+  border-radius: 5px;
+  color: rgba(255, 255, 255, 0.7); 
+  color:white;
+
+}
+
+@keyframes gradient {
+  0% {
+      background-position: 0 0;
+  }
+  100% {
+      background-position: 100% 100%;
+  }
+}
+.active{
+background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+/* background: linear-gradient(-45deg, #ee7752, #EAE3BF, #78BB7B, #23d5ab);
+background-size: 400% 400%;
+animation: gradient1 15s ease infinite;
+text-align: center;
+
+border-radius: 5px; */
+
+}
+/* .polygon-caption .caption-text {
+background-color: white;
+padding: 2px 5px;
+border: 1px solid black;
+border-radius: 5px;
+text-align: center;
+white-space: nowrap;
+font-size: 14px;
+font-weight: bold;
+color: red;
+} */
+
+/* @media (max-width: 768px) {
+.polygon-caption .caption-text {
+  font-size: 12px;
+  padding: 1px 3px;
+}
+}
+
+@media (max-width: 480px) {
+.polygon-caption .caption-text {
+  font-size: 10px;
+  padding: 1px 2px;
+}
+} */
+.header{
+height: 30px;
+/* padding: 10px; */
+background-color:#f0f0f0;
+}
+.button {
+background-color: #04AA6D;
+border: none;
+color: white;
+padding: 5px 32px;
+text-align: center;
+text-decoration: none;
+display: inline-block;
+font-size: 16px;
+
+cursor: pointer;
+
+}
+
+.loading-container {
+  /* position: fixed; */
+  top: 0; /* Align it to the top of the viewport */
+  left: 0; /* Align it to the left of the viewport */
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+  display: flex; /* Use flexbox to center the content */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  z-index: 1000; /* Ensure it appears above other content */
+}
+
+.loading-indicator {
+  width: 200px; /* Adjust the size of the loading animation */
+  height: 200px; /* Adjust the size of the loading animation */
+}
+/* html, body, #map {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+} */

@@ -1,0 +1,117 @@
+.header1{
+    margin-top: 2%;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 10px;
+    border-color:rgb(34, 32, 32);
+    /* background-color: black; */
+    }
+    
+    .header3{
+      margin-top: 2%;
+      /* margin: 2px; */
+      padding: 5px;
+      border: 1px solid;
+      border-radius: 10px;
+      border-color:rgb(34, 32, 32);
+    
+      }
+      .flow1{
+        /* background-image: url('https://ecoprotectiontiruppur.s3.ap-south-1.amazonaws.com/state.jpg'); */
+        /* background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat; */
+        margin-top: 15%;
+        max-width: 100%; /* Set the maximum width to 100% */
+        max-height: 100%; /* Set the maximum height to 100% */
+        width: auto; /* Ensure the image retains its aspect ratio */
+        height: auto; /* Ensure the image retains its aspect ratio */
+        opacity: 0.6;
+      }
+      .header4{
+        margin-top: 2%;
+        padding: 15px;
+        border: 1px solid;
+        border-radius: 10px;
+        border-color:rgb(34, 32, 32);
+        max-width: 100%; /* Set the maximum width to 100% */
+        max-height: 100%; /* Set the maximum height to 100% */
+        /* background-image: url('https://ecoprotectiontiruppur.s3.ap-south-1.amazonaws.com/valve.jpg');
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat; */
+        }
+        .chart-container {
+            width: 100%; /* Set chart container width to 100% */
+            height: 100%; /* Set chart container height to 100% */
+          }
+      .imagechart{
+        height:100%;
+        background-image: url('https://mokveld.com/media/about_mokveld/mokveld_axial_flow.jpg');
+        background-size: cover; /* Cover the entire element */
+        background-position: center center; /* Center the image both horizontally and vertically */
+        background-repeat: no-repeat; /* Do not repeat the image */
+      }
+      .rowstyle {
+        /* Set background image */
+        /* background-image: url('https://mokveld.com/media/about_mokveld/mokveld_axial_flow.jpg'); */
+        
+        /* Control background image size */
+        background-size: cover; /* Cover the entire element */
+        /* background-size: contain; /* Fit the image within the element without stretching */
+    
+        /* Control background image position */
+        background-position: center center; /* Center the image both horizontally and vertically */
+        /* background-position: top left; /* Align the image to the top left corner */
+    
+        /* Control background image repeat */
+        background-repeat: no-repeat; /* Do not repeat the image */
+        /* background-repeat: repeat-x; /* Repeat the image horizontally */
+        /* background-repeat: repeat-y; /* Repeat the image vertically */
+    
+        /* Optionally set background color */
+        /* background-color: #f0f0f0; /* Set a background color behind the image */
+        
+        /* Optionally set other styles */
+        /* width: 100%; /* Set the width of the element */
+        /* height: 200px; /* Set the height of the element */
+        /* border: 1px solid #000; /* Add a border around the element */
+    }
+    
+    .header0{
+      /* margin-top: 10%; */
+    padding: 0px;
+    border: 5px solid;
+    border-color:black;
+    }
+    /* .custom-table {
+      border: 2px solid red;
+    } */
+    /* .custom-table td {
+      border: 1px dashed blue;
+    }
+    .custom-table th{
+     background-color: none;
+    } */
+    .active{
+      background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+      /* background: linear-gradient(-45deg, #ee7752, #EAE3BF, #78BB7B, #23d5ab);
+      background-size: 400% 400%;
+      animation: gradient1 15s ease infinite;
+      text-align: center;
+    
+      border-radius: 5px; */
+    
+    }
+    
+    .header2{
+      margin-top: 2%;
+      padding: 20px;
+      /* border: 1px solid; */
+      /* border-color:rgb(34, 32, 32); */
+      background-color: black;
+      }
+      .container-fluid{
+        height: 100%;
+        width: 100%;
+      }
